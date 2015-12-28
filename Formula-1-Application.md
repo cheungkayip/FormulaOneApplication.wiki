@@ -8,6 +8,7 @@ All the textual information that is displayed are taken from [http://www.ergast.
 The images (Driver, Helmets, Circuits, Teamlogos) are taken from [http://www.formula1.com](http://www.formula1.com) 
 
 All the copyright and credits for the textual information goes to [http://www.ergast.com/mrd](http://www.ergast.com/mrd)
+
 All the copyright and credits for the images goes to [http://www.formula1.com](http://www.formula1.com) 
 
 I do not own or have the right over these texts or images.
